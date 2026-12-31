@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use ris-bridge in your systematic review or open-science workflow, please cite it as below."
+title: "ris-bridge: Open-science .ris bridge across PubMed, Scopus, SciELO, LILACS, ASReview, and Zotero"
+version: 0.1.0
+date-released: 2026-12-30
+license: MIT
+repository-code: "https://github.com/guircayres/ris-bridge"
+url: "https://github.com/guircayres/ris-bridge"
+authors:
+  - name: "Guilherme"
+keywords:
+  - systematic-review
+  - ris
+  - asreview
+  - zotero
+  - prisma-2020
+  - open-science
+  - bibliometrics
